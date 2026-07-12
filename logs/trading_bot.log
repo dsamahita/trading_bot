@@ -1,0 +1,168 @@
+2026-07-04 23:59:45 - root - INFO - ==================================================
+2026-07-04 23:59:45 - root - INFO - Trading Bot Started
+2026-07-04 23:59:45 - root - INFO - ==================================================
+2026-07-04 23:59:45 - root - INFO - Initializing Binance Futures Testnet client...
+2026-07-04 23:59:45 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-07-04 23:59:46 - bot.client - ERROR - Failed to initialize Binance client: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-04 23:59:46 - root - ERROR - Fatal error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+Traceback (most recent call last):
+  File "C:\Users\HOME\Desktop\trading_bot\cli.py", line 148, in main
+    client = BinanceFuturesClient(api_key, api_secret)
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 32, in __init__
+    self._initialize_client()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 43, in _initialize_client
+    self.client.futures_account()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 8373, in futures_account
+    return self._request_futures_api("get", "account", True, 2, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 148, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-04 23:59:48 - root - INFO - ==================================================
+2026-07-04 23:59:48 - root - INFO - Trading Bot Started
+2026-07-04 23:59:48 - root - INFO - ==================================================
+2026-07-04 23:59:48 - root - INFO - Initializing Binance Futures Testnet client...
+2026-07-04 23:59:48 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-07-04 23:59:49 - bot.client - ERROR - Failed to initialize Binance client: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-04 23:59:49 - root - ERROR - Fatal error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+Traceback (most recent call last):
+  File "C:\Users\HOME\Desktop\trading_bot\cli.py", line 148, in main
+    client = BinanceFuturesClient(api_key, api_secret)
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 32, in __init__
+    self._initialize_client()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 43, in _initialize_client
+    self.client.futures_account()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 8373, in futures_account
+    return self._request_futures_api("get", "account", True, 2, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 148, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-05 00:00:32 - root - INFO - ==================================================
+2026-07-05 00:00:32 - root - INFO - Trading Bot Started
+2026-07-05 00:00:32 - root - INFO - ==================================================
+2026-07-05 00:00:32 - root - INFO - Initializing Binance Futures Testnet client...
+2026-07-05 00:00:32 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-07-05 00:00:34 - bot.client - ERROR - Failed to initialize Binance client: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-05 00:00:34 - root - ERROR - Fatal error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+Traceback (most recent call last):
+  File "C:\Users\HOME\Desktop\trading_bot\cli.py", line 148, in main
+    client = BinanceFuturesClient(api_key, api_secret)
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 32, in __init__
+    self._initialize_client()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 43, in _initialize_client
+    self.client.futures_account()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 8373, in futures_account
+    return self._request_futures_api("get", "account", True, 2, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 148, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-05 00:04:25 - root - INFO - ==================================================
+2026-07-05 00:04:25 - root - INFO - Trading Bot Started
+2026-07-05 00:04:25 - root - INFO - ==================================================
+2026-07-05 00:04:25 - root - INFO - Initializing Binance Futures Testnet client...
+2026-07-05 00:04:25 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-07-05 00:04:26 - bot.client - ERROR - Failed to initialize Binance client: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-05 00:04:26 - root - ERROR - Fatal error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+Traceback (most recent call last):
+  File "C:\Users\HOME\Desktop\trading_bot\cli.py", line 148, in main
+    client = BinanceFuturesClient(api_key, api_secret)
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 32, in __init__
+    self._initialize_client()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 43, in _initialize_client
+    self.client.futures_account()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 8373, in futures_account
+    return self._request_futures_api("get", "account", True, 2, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 148, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-05 00:05:19 - root - INFO - ==================================================
+2026-07-05 00:05:19 - root - INFO - Trading Bot Started
+2026-07-05 00:05:19 - root - INFO - ==================================================
+2026-07-05 00:05:19 - root - INFO - Initializing Binance Futures Testnet client...
+2026-07-05 00:05:19 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-07-05 00:05:20 - bot.client - ERROR - Failed to initialize Binance client: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-05 00:05:20 - root - ERROR - Fatal error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+Traceback (most recent call last):
+  File "C:\Users\HOME\Desktop\trading_bot\cli.py", line 148, in main
+    client = BinanceFuturesClient(api_key, api_secret)
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 32, in __init__
+    self._initialize_client()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 43, in _initialize_client
+    self.client.futures_account()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 8373, in futures_account
+    return self._request_futures_api("get", "account", True, 2, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 148, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-05 00:29:55 - root - INFO - ==================================================
+2026-07-05 00:29:55 - root - INFO - Trading Bot Started
+2026-07-05 00:29:55 - root - INFO - ==================================================
+2026-07-05 00:29:55 - root - INFO - Initializing Binance Futures Testnet client...
+2026-07-05 00:29:55 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-07-05 00:29:57 - bot.client - ERROR - Failed to initialize Binance client: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-05 00:29:57 - root - ERROR - Fatal error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+Traceback (most recent call last):
+  File "C:\Users\HOME\Desktop\trading_bot\cli.py", line 148, in main
+    client = BinanceFuturesClient(api_key, api_secret)
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 32, in __init__
+    self._initialize_client()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\Desktop\trading_bot\bot\client.py", line 43, in _initialize_client
+    self.client.futures_account()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 8373, in futures_account
+    return self._request_futures_api("get", "account", True, 2, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 148, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HOME\AppData\Local\Programs\Python\Python313\Lib\site-packages\binance\client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
